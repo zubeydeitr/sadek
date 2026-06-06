@@ -1,0 +1,10 @@
+<section class="newsletter page-width">
+  <div><p class="eyebrow">رسائل لطيفة فقط</p><h2>كن أول من يعرف عن قطعنا الجديدة.</h2></div>
+  {% form 'customer', class: 'newsletter-form' %}
+    <input type="hidden" name="contact[tags]" value="newsletter">
+    <label class="visually-hidden" for="NewsletterEmail">البريد الإلكتروني</label>
+    <input id="NewsletterEmail" type="email" name="contact[email]" placeholder="بريدك الإلكتروني" required>
+    <button class="button button-light" type="submit">اشترك الآن</button>
+  {% endform %}
+</section>
+{% schema %}{"name":"النشرة البريدية","presets":[{"name":"النشرة البريدية"}]}{% endschema %}
