@@ -1,0 +1,8 @@
+{% if section.settings.text != blank %}
+  <div class="announcement" role="region" aria-label="إعلان">
+    <div class="page-width">{{ section.settings.text }}</div>
+  </div>
+{% endif %}
+{% schema %}
+{"name":"شريط الإعلان","settings":[{"type":"text","id":"text","label":"النص","default":"شحن مجاني للطلبات فوق 250 ر.س — استبدال سهل خلال 14 يومًا"}]}
+{% endschema %}

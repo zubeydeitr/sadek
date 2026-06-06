@@ -1,0 +1,18 @@
+<header class="site-header">
+  <div class="page-width header-inner">
+    <a class="brand" href="{{ routes.root_url }}" aria-label="{{ shop.name }} — الرئيسية">
+      <span class="brand-mark">س</span><span>{{ section.settings.brand_name | default: shop.name }}</span>
+    </a>
+    <nav class="main-nav" aria-label="التنقل الرئيسي">
+      <a href="{{ routes.root_url }}">الرئيسية</a>
+      <a href="{{ routes.all_products_collection_url }}">المتجر</a>
+      <a href="#story">قصتنا</a>
+    </nav>
+    <a class="cart-link" href="{{ routes.cart_url }}" aria-label="السلة، {{ cart.item_count }} منتج">
+      <span>السلة</span><span class="cart-count">{{ cart.item_count }}</span>
+    </a>
+  </div>
+</header>
+{% schema %}
+{"name":"الترويسة","settings":[{"type":"text","id":"brand_name","label":"اسم العلامة","default":"سَكينة"}]}
+{% endschema %}
